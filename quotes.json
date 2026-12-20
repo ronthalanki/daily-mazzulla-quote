@@ -634,6 +634,14 @@
     "context": "Asked for injury analysis after Kendrick Perkins mocked his intelligence:"
   },
   {
+    "id": "candidate-158a285cff90ffdb",
+    "text": "A lot of meditation, a lot of journaling, a lot of just not being so mad at him all the time. But I love him.",
+    "source_url": "https://www.celticsblog.com/boston-celtics-news/149601/joe-mazzulla-celtics-hornets-neemias-queta",
+    "added_at": "2026-11-09",
+    "kind": "quote",
+    "context": "On hugging Neemias Queta instead of yelling after a rebounding tangle:"
+  },
+  {
     "id": "candidate-80c56ed960bd4cc6",
     "text": "But up to like six out of 10, I try to keep it in Spanish.",
     "source_url": "https://www.sportsnet.ca/nba/article/young-contributors-step-up-but-raptors-fade-in-second-half-of-loss-to-celtics/",
@@ -648,11 +656,5 @@
     "added_at": "2026-11-16",
     "kind": "quote",
     "context": "On Jayson Tatum handling the attention around his first game against former teammate Jaylen Brown:"
-    "id": "candidate-158a285cff90ffdb",
-    "text": "A lot of meditation, a lot of journaling, a lot of just not being so mad at him all the time. But I love him.",
-    "source_url": "https://www.celticsblog.com/boston-celtics-news/149601/joe-mazzulla-celtics-hornets-neemias-queta",
-    "added_at": "2026-11-09",
-    "kind": "quote",
-    "context": "On hugging Neemias Queta instead of yelling after a rebounding tangle:"
   }
 ]
